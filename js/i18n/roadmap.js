@@ -74,21 +74,21 @@ window.PAGE_I18N = {
             <span class="roadmap-status status-progress">В работе</span>
             <div>
                 <h3>Релиз в Google Play</h3>
-                <p>Публикация StadFlow с PRO как подпиской через Google Play.</p>
+                <p>Закрытое тестирование с тестерами завершено; StadFlow готовится к публичному выпуску в Google Play, PRO — подпиской.</p>
             </div>
         </div>
         <div class="roadmap-item">
-            <span class="roadmap-status status-next">Далее</span>
+            <span class="roadmap-status status-progress">В тестировании</span>
             <div>
                 <h3>Название и категория из приложения</h3>
-                <p>Задать, как называется эфир и в каком разделе он лежит, не открывая браузер.</p>
+                <p>Одно название сразу на все площадки и категория для каждой — задаются в приложении, без браузера. YouTube, Twitch и Kick.</p>
             </div>
         </div>
         <div class="roadmap-item">
-            <span class="roadmap-status status-next">Далее</span>
+            <span class="roadmap-status status-progress">В тестировании</span>
             <div>
-                <h3>Счётчик зрителей на панели</h3>
-                <p>Сколько человек смотрит — там, куда стример и так смотрит.</p>
+                <h3>Индикатор уровня микрофона</h3>
+                <p>Движущаяся полоска, которая показывает, что звук идёт: под громкостью до эфира и за кнопкой микрофона на панели во время стрима.</p>
             </div>
         </div>
         <div class="roadmap-item">
@@ -106,17 +106,24 @@ window.PAGE_I18N = {
             </div>
         </div>
         <div class="roadmap-item">
-            <span class="roadmap-status status-next">Далее</span>
+            <span class="roadmap-status status-progress">В тестировании</span>
             <div>
-                <h3>Индикатор уровня микрофона</h3>
-                <p>Живая шкала, которая доказывает, что звук идёт.</p>
+                <h3>Счётчик зрителей</h3>
+                <p>Сколько людей смотрят на YouTube, Twitch и Kick вместе — рядом с таймером эфира и на панели поверх игры. Обновляется примерно раз в минуту.</p>
+            </div>
+        </div>
+        <div class="roadmap-item">
+            <span class="roadmap-status status-progress">В тестировании</span>
+            <div>
+                <h3>Анонс в Discord</h3>
+                <p>Вставьте вебхук канала в Настройках, и StadFlow один раз опубликует там ваше сообщение со ссылками, когда эфир начнётся. Переподключение не повторяет анонс.</p>
             </div>
         </div>
         <div class="roadmap-item">
             <span class="roadmap-status status-next">Далее</span>
             <div>
-                <h3>Уведомление в Discord</h3>
-                <p>Один вебхук и одно сообщение в начале эфира.</p>
+                <h3>Готовые алерты для веб-оверлея</h3>
+                <p>Готовые алерты StreamElements и Streamlabs, чтобы донаты появлялись на картинке без инструкции по настройке.</p>
             </div>
         </div>
         <div class="roadmap-item">
@@ -216,21 +223,21 @@ window.PAGE_I18N = {
             <span class="roadmap-status status-progress">У роботі</span>
             <div>
                 <h3>Реліз у Google Play</h3>
-                <p>Публікація StadFlow з PRO як підпискою через Google Play.</p>
+                <p>Закрите тестування з тестерами завершено; StadFlow готується до публічного випуску в Google Play, PRO — підпискою.</p>
             </div>
         </div>
         <div class="roadmap-item">
-            <span class="roadmap-status status-next">Далі</span>
+            <span class="roadmap-status status-progress">У тестуванні</span>
             <div>
                 <h3>Назва та категорія із застосунку</h3>
-                <p>Задати, як називається ефір і в якому розділі він лежить, не відкриваючи браузер.</p>
+                <p>Одна назва одразу на всі майданчики й категорія для кожного — задаються в застосунку, без браузера. YouTube, Twitch і Kick.</p>
             </div>
         </div>
         <div class="roadmap-item">
-            <span class="roadmap-status status-next">Далі</span>
+            <span class="roadmap-status status-progress">У тестуванні</span>
             <div>
-                <h3>Лічильник глядачів на панелі</h3>
-                <p>Скільки людей дивиться — там, куди стример і так дивиться.</p>
+                <h3>Індикатор рівня мікрофона</h3>
+                <p>Рухома смужка, яка показує, що звук іде: під гучністю до ефіру й за кнопкою мікрофона на панелі під час стриму.</p>
             </div>
         </div>
         <div class="roadmap-item">
@@ -248,17 +255,24 @@ window.PAGE_I18N = {
             </div>
         </div>
         <div class="roadmap-item">
-            <span class="roadmap-status status-next">Далі</span>
+            <span class="roadmap-status status-progress">У тестуванні</span>
             <div>
-                <h3>Індикатор рівня мікрофона</h3>
-                <p>Жива шкала, яка доводить, що звук іде.</p>
+                <h3>Лічильник глядачів</h3>
+                <p>Скільки людей дивляться на YouTube, Twitch і Kick разом — поруч із таймером ефіру та на панелі поверх гри. Оновлюється приблизно раз на хвилину.</p>
+            </div>
+        </div>
+        <div class="roadmap-item">
+            <span class="roadmap-status status-progress">У тестуванні</span>
+            <div>
+                <h3>Анонс у Discord</h3>
+                <p>Вставте вебхук каналу в Налаштуваннях, і StadFlow один раз опублікує там ваше повідомлення з посиланнями, коли ефір почнеться. Перепідключення не повторює анонс.</p>
             </div>
         </div>
         <div class="roadmap-item">
             <span class="roadmap-status status-next">Далі</span>
             <div>
-                <h3>Сповіщення в Discord</h3>
-                <p>Один вебхук і одне повідомлення на початку ефіру.</p>
+                <h3>Готові алерти для веб-оверлею</h3>
+                <p>Готові алерти StreamElements і Streamlabs, щоб донати з'являлися на картинці без інструкції з налаштування.</p>
             </div>
         </div>
         <div class="roadmap-item">
